@@ -12,6 +12,7 @@
 * 💻 End-to-end 
 * 📑 Logs 
 * 📑 Benchmarking
+* 📑 .vomix Directory
 
 
 ### Introduction
