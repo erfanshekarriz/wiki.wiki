@@ -16,7 +16,8 @@
 
 
 ### Introduction
-Since vOMIX-MEGA is a large pipeline, a tidy and accessible file structure was necessary! All output files are sorted according to the `--config outdir="results/"` user input from the command line. 
+
+Since vOMIX-MEGA is a large pipeline, a tidy and accessible file structure was necessary! All output files are sorted according to the `--config outdir="results/"` user input from the command line. Here we will break down the structural output of each of the modules. For analyzing the same data, snakemake uses this structure to check if certain analyses have been performed, so please make sure NOT to delete or alter any file names. 
 
 
 ### 🛠️ Pre-processing
