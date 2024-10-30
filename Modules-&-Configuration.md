@@ -6,10 +6,10 @@
 * 🦠 Viral Host Analysis
 * 🦠 Viral Metabolism 
 * 🦠 Viral Abundance
-* 🦠 Viral End-to-End
 * 🧫 Prokaryotic Community 
 * 🧫 Prokaryotic Binning
 * 🧫 Prokaryotic Metabolism
+* 💻 End-to-end 
 
 ### Introduction
 
