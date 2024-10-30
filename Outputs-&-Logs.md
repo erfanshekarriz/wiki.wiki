@@ -10,6 +10,9 @@
 * 🧫 Prokaryotic Binning
 * 🧫 Prokaryotic Metabolism
 * 💻 End-to-end 
+* 📑 Logs 
+* 📑 Benchmarking
+
 
 ### Introduction
 
