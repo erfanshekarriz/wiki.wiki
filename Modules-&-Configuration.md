@@ -13,24 +13,24 @@
 
 ### Introduction
 
-### 🛠️ Pre-processing (preprocess.smk) 
+### 🛠️ Pre-processing
 
-### 🛠️ Assembly & Co-assembly (assembly.smk)
+### 🛠️ Assembly & Co-assembly
 
-### 🦠 Viral Contig Identification (viral-contigident.smk)
+### 🦠 Viral Contig Identification
 
-### 🦠 Viral Taxonomy (taxonomy.smk)
+### 🦠 Viral Taxonomy
 
-### 🦠 Viral Host Analysis (host.smk)
+### 🦠 Viral Host Analysis
 
-### 🦠 Viral Metabolism (metabolism.smk)
+### 🦠 Viral Metabolism
 
-### 🦠 Viral Abundance (abundance.smk)
+### 🦠 Viral Abundance
 
-### 🦠 Viral End-to-End (end-to-end.smk)
+### 🦠 Viral End-to-End
 
-### 🧫 Prokaryotic Community (community.smk)
+### 🧫 Prokaryotic Community
 
-### 🧫 Prokaryotic Binning (binning.smk)
+### 🧫 Prokaryotic Binning
 
-### 🧫 Prokaryotic Metabolism (metabolism-prok.smk)
+### 🧫 Prokaryotic Metabolism
