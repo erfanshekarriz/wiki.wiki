@@ -56,7 +56,7 @@ snakemake --config module="viral-contigident" outdir="sample/results" datadir="s
 # 4) Viral Quantification - abundance.smk
 snakemake --config module="abundance" outdir="sample/results" datadir="sample/fastq" samplelist="sample/sample_list.tsv" cores=4 --use-conda -j 4 
 
-# 5) Viral Taxonomy - 
+# 5) Viral Taxonomy - taxonomy.smk
 snakemake --config module="taxonomy" outdir="sample/results" datadir="sample/fastq" samplelist="sample/sample_list.tsv" cores=4 --use-conda -j 4 
 
 # 6) Viral Host Analysis - host.smk
