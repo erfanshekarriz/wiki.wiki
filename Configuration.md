@@ -11,9 +11,24 @@
 * 🧫 Prokaryotic Metabolism
 * 💻 End-to-end 
 
-### Introduction
+### General Configuration
+
+#### Input sample_list.tsv
+#### Input SRA Accessions
+#### Custom Modular Input
+#### Changing Configuration Using config.yml File
+#### Changing Configuration Using Command Line
+#### Documenting config.yml File & Reproducibility
 
 ### 🛠️ Pre-processing
+
+#### Quick Run
+```
+
+```
+#### Host Decontamination [Optional]
+#### Generating Custom Host Index 
+
 
 ### 🛠️ Assembly & Co-assembly
 
