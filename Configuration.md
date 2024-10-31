@@ -24,7 +24,13 @@
 
 #### Quick Run
 ```
-
+snakemake --config \
+    module="preprocess" \
+    outdir="sample/results" \
+    datadir="sample/fastq" \
+    samplelist="sample/sample_list.tsv" \
+    cores=4 \
+    --use-conda -j 4
 ```
 #### Host Decontamination [Optional]
 #### Generating Custom Host Index 
